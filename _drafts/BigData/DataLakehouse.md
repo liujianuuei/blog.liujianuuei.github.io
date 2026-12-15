@@ -108,7 +108,9 @@ Kappa(κ) 架构的核心是流式处理，不再有独立的批处理。
 
 #### 一、业务库 MySQL 表 → Kafka
 
-创建数据同步（DTS）任务，在表维度创建任务，区分全量还是增量同步等。
+创建数据同步（DTS）任务，在表维度创建任务，区分全量还是增量同步等。典型链路如下：
+
+![DTS链路](dw-arch-realtime-dts-datalink.png)
 
 注：阿里通过`[瑶池数据库/数据传输服务/DTS平台](https://dtsnew.console.aliyun.com/)`支持 DTS 任务。
 
