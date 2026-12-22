@@ -110,7 +110,7 @@ Kappa(κ) 架构的核心是流式处理，不再有独立的批处理。
 
 创建数据同步（DTS）任务，在表维度创建任务，区分全量还是增量同步等。典型链路如下：
 
-`源库 binlog` → [ `DTS 采集模块` → `DTS 缓存模块` → `DTS 写入模块` ] → `Kafka`
+`源库 binlog` → | `DTS 采集模块` → `DTS 缓存模块` → `DTS 写入模块` | → `Kafka`
 
 ![DTS链路](realtime-dts-datalink-mysql-kafka.png)
 
