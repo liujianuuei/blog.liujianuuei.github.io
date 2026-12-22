@@ -112,6 +112,8 @@ Kappa(κ) 架构的核心是流式处理，不再有独立的批处理。
 
 ![DTS链路](realtime-dts-datalink-mysql-kafka.png)
 
+细分来看：源库 binlog → DTS 采集模块 → DTS 缓存模块 → DTS 写入模块 → Kafka
+
 注：阿里通过[`瑶池数据库/数据传输服务/DTS平台`](https://dtsnew.console.aliyun.com/)支持 DTS 任务。
 
 #### 二、Kafka → Paimon 表
