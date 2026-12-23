@@ -9,7 +9,7 @@ Kafka 是基于"订阅"模式的消息队列。消息的生产者和消费者最
 
 ![](realtime-messaging-kafka.jpg)
 
-*📌注：当组（Consumer Group）内 Consumer 数量发生变化，或 Topic Partition 数量发生变化时，会触发 Rebalance（重平衡），重新分配分区。*
+*📌注：当组（Consumer Group）内 Consumer 数量变化，或 Topic Partition 数量变化时，会触发 Rebalance（重平衡），重新分配分区。*
 
 ### Kafka 在流处理中的作用
 
