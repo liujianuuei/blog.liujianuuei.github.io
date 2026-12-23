@@ -9,6 +9,8 @@ Kafka 是基于"订阅"模式的消息队列。消息的生产者和消费者最
 
 ![](realtime-messaging-kafka.jpg)
 
+> 注：当组（Consumer Group）内 Consumer 数量发生变化，或 Topic Partition 数量发生变化时，会触发 Rebalance（重平衡），重新分配分区。
+
 ### Kafka 在流处理中的作用
 
 Kafka 作为流处理系统（比如稍后讨论的 Flink）的数据来源介质，并不只是提供输入数据这么简单。事实上，正是由于 Kafka 这种消息组件的存在，才让 Flink 这种系统成为可能。
