@@ -122,9 +122,9 @@ Kappa(κ) 架构的核心是流式处理，不再有独立的批处理。
 
 典型 FlinkSQL 任务处理框架如下：
 
-→ 声明`Kafka消息`表示
-→ *声明`Paimon表`表示（可选，建议提前建好，同步代码里就）*
-→ 执行`INSERT-SELECT-FROM`语句落表
+- 声明`Kafka消息`表示
+- *声明`Paimon表`表示（可选，建议提前建好，同步代码里就）*
+- 执行`INSERT-SELECT-FROM`语句落表
 
 **Flink SQL**
 
